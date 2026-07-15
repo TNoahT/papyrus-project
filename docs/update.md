@@ -298,6 +298,21 @@ fois (ce qui n'était pas le cas avant 2016). En général, les mots-clés angla
 prennent de plus en plus de place depuis 2016, montrant une certaine 
 anglicisation de la recherche.
 
+### Comparaison avec OAI-PMH
+La méthode utilisée pour extraire les données fut du moissonnage de Web. Cette 
+stratégie n'est pas la plus efficace. Le protocol OAI-PMH est un protocol créé
+précisément pour l'extraction de masse de métadonnées, et Papyrus supporte
+cette stratégie. C'est donc une technique beaucoup plus rapide que le moissonnage Web.
+De plus, les documents extraits avec les deux stratégies sont les mêmes. 
+Par contre, le moissonnage Web est plus complet et plus intuitif; afin d'arriver
+aux mêmes champs de données que ceux récupérés facilement avec moissonnage,
+il fallut exploiter quatre schémas de métadonnées différents, et combiner les
+résultats, pusique chaque schéma offre des champs d'information différents. 
+Avec le moissonnage, tous les champs pour un document donné furent extraits en une seule
+requête Web, sans devoir combiner les résultats de plusieurs ressources.
+
+Bref, bien que le protocol OAI-PMH soit beaucoup plus rapide pour l'extraction des
+données, le moissonnage reste plus intuitif et plus facilement complet.
 
 ## 25 mars 2026 - Analyse des données
 Un total de 33,880 documents furent extraits le 14 février 2026. 
